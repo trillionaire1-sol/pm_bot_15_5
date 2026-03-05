@@ -1,0 +1,4 @@
+--- Polymarket Arbitrage Bot PnL Report - 2026-03-03 13:41:26 ---
+
+No PnL data found in bot.log yet.
+This report refreshes every 30 minutes. Check back after the bot has executed trades.
